@@ -1,0 +1,213 @@
+[2025-08-01 08:22:15] Executing bootstrap tasks
+[2025-08-01 08:22:15] OpenJDK Runtime Environment 21.0.7+6-LTS
+[2025-08-01 08:22:15] Product org.eclipse.products.epp.package.java.2025-06
+[2025-08-01 08:22:15] Bundle org.eclipse.oomph.setup 1.32.0.v20250521-1019, build=939, branch=e3c6c0bb2f085c104beee4d836bfc74beff72398
+[2025-08-01 08:22:15] Bundle org.eclipse.oomph.setup.core 1.34.0.v20250509-1106, build=939, branch=e3c6c0bb2f085c104beee4d836bfc74beff72398
+[2025-08-01 08:22:15] Bundle org.eclipse.oomph.setup.p2 1.22.0.v20250302-1233, build=939, branch=e3c6c0bb2f085c104beee4d836bfc74beff72398
+[2025-08-01 08:22:15] Performing P2 Director (Eclipse IDE for Java Developers (2025-06) + JRE 21.0.8)
+[2025-08-01 08:22:15] Offline = false
+[2025-08-01 08:22:15] Mirrors = true
+[2025-08-01 08:22:15] Resolving 29 requirements from 4 repositories to C:\Users\Admin\eclipse\java-2025-062\eclipse
+[2025-08-01 08:22:15] Requirement org.eclipse.equinox.p2.iu:org.eclipse.justj.openjdk.hotspot.jre.full.feature.group (filter=(|(&(osgi.arch=aarch64)(osgi.os=linux))(&(osgi.arch=aarch64)(osgi.os=macosx))(&(osgi.arch=aarch64)(osgi.os=win32))(&(osgi.arch=ppc64le)(osgi.os=linux))(&(osgi.arch=riscv64)(osgi.os=linux))(&(osgi.arch=x86_64)(osgi.os=linux))(&(osgi.arch=x86_64)(osgi.os=macosx))(&(osgi.arch=x86_64)(osgi.os=win32))))
+[2025-08-01 08:22:15] Requirement org.eclipse.equinox.p2.iu:epp.package.java [4.36.0,5.0.0) (filter=(|(&(osgi.arch=aarch64)(osgi.os=linux)(osgi.ws=gtk))(&(osgi.arch=aarch64)(osgi.os=macosx)(osgi.ws=cocoa))(&(osgi.arch=aarch64)(osgi.os=win32)(osgi.ws=win32))(&(osgi.arch=riscv64)(osgi.os=linux)(osgi.ws=gtk))(&(osgi.arch=x86_64)(osgi.os=linux)(osgi.ws=gtk))(&(osgi.arch=x86_64)(osgi.os=macosx)(osgi.ws=cocoa))(&(osgi.arch=x86_64)(osgi.os=win32)(osgi.ws=win32))))
+[2025-08-01 08:22:15] Requirement org.eclipse.equinox.p2.iu:org.eclipse.platform.feature.group [4.36.0,5.0.0)
+[2025-08-01 08:22:15] Requirement org.eclipse.equinox.p2.iu:org.eclipse.rcp.feature.group [4.36.0,5.0.0)
+[2025-08-01 08:22:15] Requirement org.eclipse.equinox.p2.iu:org.eclipse.buildship.feature.group
+[2025-08-01 08:22:15] Requirement org.eclipse.equinox.p2.iu:org.eclipse.eclemma.feature.feature.group
+[2025-08-01 08:22:15] Requirement org.eclipse.equinox.p2.iu:org.eclipse.egit.feature.group
+[2025-08-01 08:22:15] Requirement org.eclipse.equinox.p2.iu:org.eclipse.epp.mpc.feature.group
+[2025-08-01 08:22:15] Requirement org.eclipse.equinox.p2.iu:org.eclipse.jdt.bcoview.feature.feature.group
+[2025-08-01 08:22:15] Requirement org.eclipse.equinox.p2.iu:org.eclipse.jdt.feature.group
+[2025-08-01 08:22:15] Requirement org.eclipse.equinox.p2.iu:org.eclipse.jgit.feature.group
+[2025-08-01 08:22:15] Requirement org.eclipse.equinox.p2.iu:org.eclipse.m2e.feature.feature.group
+[2025-08-01 08:22:15] Requirement org.eclipse.equinox.p2.iu:org.eclipse.m2e.lemminx.feature.feature.group
+[2025-08-01 08:22:15] Requirement org.eclipse.equinox.p2.iu:org.eclipse.m2e.logback.feature.feature.group
+[2025-08-01 08:22:15] Requirement org.eclipse.equinox.p2.iu:org.eclipse.mylyn.commons.activity.feature.feature.group
+[2025-08-01 08:22:15] Requirement org.eclipse.equinox.p2.iu:org.eclipse.mylyn.egit.feature.feature.group
+[2025-08-01 08:22:15] Requirement org.eclipse.equinox.p2.iu:org.eclipse.mylyn.git.feature.feature.group
+[2025-08-01 08:22:15] Requirement org.eclipse.equinox.p2.iu:org.eclipse.mylyn.github.feature.feature.group
+[2025-08-01 08:22:15] Requirement org.eclipse.equinox.p2.iu:org.eclipse.mylyn.ide.feature.feature.group
+[2025-08-01 08:22:15] Requirement org.eclipse.equinox.p2.iu:org.eclipse.mylyn.jdt.feature.feature.group
+[2025-08-01 08:22:15] Requirement org.eclipse.equinox.p2.iu:org.eclipse.mylyn.jenkins.feature.feature.group
+[2025-08-01 08:22:15] Requirement org.eclipse.equinox.p2.iu:org.eclipse.mylyn.reviews.feature.feature.group
+[2025-08-01 08:22:15] Requirement org.eclipse.equinox.p2.iu:org.eclipse.mylyn.wikitext.feature.feature.group
+[2025-08-01 08:22:15] Requirement org.eclipse.equinox.p2.iu:org.eclipse.tips.feature.feature.group
+[2025-08-01 08:22:15] Requirement org.eclipse.equinox.p2.iu:org.eclipse.tm.terminal.feature.feature.group
+[2025-08-01 08:22:15] Requirement org.eclipse.equinox.p2.iu:org.eclipse.tm4e.feature.feature.group
+[2025-08-01 08:22:15] Requirement org.eclipse.equinox.p2.iu:org.eclipse.tm4e.language_pack.feature.feature.group
+[2025-08-01 08:22:15] Requirement org.eclipse.equinox.p2.iu:org.eclipse.wildwebdeveloper.xml.feature.feature.group
+[2025-08-01 08:22:15] Requirement org.eclipse.equinox.p2.iu:org.eclipse.oomph.setup.feature.group
+[2025-08-01 08:22:15] Repository https://download.eclipse.org/justj/jres/21/updates/release/latest
+[2025-08-01 08:22:15] Repository https://download.eclipse.org/technology/epp/packages/2025-06/202506041200
+[2025-08-01 08:22:15] Repository https://download.eclipse.org/releases/2025-06/202506111000
+[2025-08-01 08:22:15] Repository https://download.eclipse.org/oomph/updates/milestone/latest
+[2025-08-01 08:22:17] Calculating requirements and dependencies.
+[2025-08-01 08:22:19] Computing prerequisite plan
+[2025-08-01 08:22:22] Collecting 96 artifacts from https://download.eclipse.org/releases/2025-06/202506111000
+[2025-08-01 08:22:23] Fetching 202506111000&countryCode=in&timeZone=5&format=xml from https://www.eclipse.org/downloads/download.php?format=xml&file=/releases/2025-06/
+[2025-08-01 08:22:23] Fetching org.eclipse.equinox.p2.touchpoint.natives_1.5.600.v20250519-0525.jar from https://mirrors.aliyun.com/eclipse//releases/2025-06/202506111000/plugins/ (91.37kB)
+[2025-08-01 08:22:24] Fetching org.eclipse.equinox.app_1.7.400.v20250515-0510.jar from https://mirror.kakao.com/eclipse/releases/2025-06/202506111000/plugins/ (93.61kB)
+[2025-08-01 08:22:24] Fetching org.eclipse.mylyn.commons.repositories.ui_4.7.0.v20250326-1000.jar from https://mirror.umd.edu/eclipse/releases/2025-06/202506111000/plugins/ (95.01kB)
+[2025-08-01 08:22:24] Fetching org.eclipse.ecf.provider.filetransfer.httpclientjava_2.1.0.v20250108-1923.jar from https://mirror.library.ucy.ac.cy/eclipse/releases/2025-06/202506111000/plugins/ (94.26kB)
+[2025-08-01 08:22:24] Fetching org.eclipse.oomph.preferences_1.15.0.v20250411-0846.jar from https://mirrors.nju.edu.cn/eclipse//releases/2025-06/202506111000/plugins/ (90.72kB)
+[2025-08-01 08:22:24] Fetching org.apache.xml.resolver_1.2.0.v20230928-1222.jar from https://mirrors.aliyun.com/eclipse//releases/2025-06/202506111000/plugins/ (93.76kB)
+[2025-08-01 08:22:24] Fetching org.objectweb.asm.util_9.8.0.jar from https://mirrors.xmission.com/eclipse/releases/2025-06/202506111000/plugins/ (92.34kB)
+[2025-08-01 08:22:24] Fetching org.eclipse.mylyn.commons.screenshots_4.7.0.v20250326-1000.jar from https://mirrors.aliyun.com/eclipse//releases/2025-06/202506111000/plugins/ (95.39kB)
+[2025-08-01 08:22:24] Fetching org.eclipse.core.expressions_3.9.400.v20240413-1529.jar from https://mirrors.aliyun.com/eclipse//releases/2025-06/202506111000/plugins/ (95.4kB)
+[2025-08-01 08:22:24] Fetching org.eclipse.emf.ecore.change_2.17.0.v20240604-0832.jar from https://mirrors.aliyun.com/eclipse//releases/2025-06/202506111000/plugins/ (95.56kB)
+[2025-08-01 08:22:25] Fetching org.eclipse.mylyn.tasks.bugs_4.7.0.v20250326-1000.jar from https://mirrors.aliyun.com/eclipse//releases/2025-06/202506111000/plugins/ (95.67kB)
+[2025-08-01 08:22:25] Fetching org.osgi.service.http.whiteboard_1.1.1.202109301733.jar from https://mirrors.aliyun.com/eclipse//releases/2025-06/202506111000/plugins/ (97.27kB)
+[2025-08-01 08:22:25] Fetching org.eclipse.mylyn.reviews.edit_4.7.0.v20250326-1000.jar from https://mirrors.aliyun.com/eclipse//releases/2025-06/202506111000/plugins/ (97.65kB)
+[2025-08-01 08:22:25] Fetching org.eclipse.emf.databinding_1.9.0.v20240604-0832.jar from https://mirrors.aliyun.com/eclipse//releases/2025-06/202506111000/plugins/ (96.49kB)
+[2025-08-01 08:22:25] Fetching org.eclipse.oomph.setup.sync_1.19.0.v20250509-1106.jar from https://mirrors.aliyun.com/eclipse//releases/2025-06/202506111000/plugins/ (102.56kB)
+[2025-08-01 08:22:25] Fetching org.eclipse.update.configurator_3.5.700.v20250512-0645.jar from https://mirrors.aliyun.com/eclipse//releases/2025-06/202506111000/plugins/ (101.39kB)
+[2025-08-01 08:22:25] Fetching org.eclipse.core.contenttype_3.9.600.v20241001-1711.jar from https://mirrors.aliyun.com/eclipse//releases/2025-06/202506111000/plugins/ (104.93kB)
+[2025-08-01 08:22:25] Fetching org.eclipse.equinox.p2.updatesite_1.3.700.v20250323-0539.jar from https://mirrors.aliyun.com/eclipse//releases/2025-06/202506111000/plugins/ (105.85kB)
+[2025-08-01 08:22:25] Fetching org.eclipse.text.quicksearch_1.3.100.v20250423-1201.jar from https://mirrors.aliyun.com/eclipse//releases/2025-06/202506111000/plugins/ (106.65kB)
+[2025-08-01 08:22:25] Fetching org.eclipse.mylyn.commons.repositories.ui_4.7.0.v20250326-1000.jar from https://mirror.umd.edu/eclipse/releases/2025-06/202506111000/plugins/
+[2025-08-01 08:22:25] Fetching org.eclipse.mylyn.context.tasks.ui_4.7.0.v20250326-1000.jar from https://mirrors.aliyun.com/eclipse//releases/2025-06/202506111000/plugins/ (106.8kB)
+[2025-08-01 08:22:25] Fetching org.eclipse.equinox.p2.ui.sdk_1.3.500.v20250521-0421.jar from https://download.eclipse.org/releases/2025-06/202506111000/plugins/ (94.12kB)
+[2025-08-01 08:22:25] Fetching org.eclipse.equinox.p2.publisher_1.9.500.v20250518-0605.jar from https://mirrors.aliyun.com/eclipse//releases/2025-06/202506111000/plugins/ (106.97kB)
+[2025-08-01 08:22:25] Fetching org.eclipse.jsch.ui_1.5.700.v20250504-2222.jar from https://mirror.kakao.com/eclipse/releases/2025-06/202506111000/plugins/ (98.53kB)
+[2025-08-01 08:22:25] Fetching org.eclipse.eclemma.core_3.1.10.202505212130.jar from https://mirror.kakao.com/eclipse/releases/2025-06/202506111000/plugins/ (103.41kB)
+[2025-08-01 08:22:26] Fetching org.eclipse.mylyn.wikitext.asciidoc_4.7.0.v20250326-1000.jar from https://mirrors.aliyun.com/eclipse//releases/2025-06/202506111000/plugins/ (108.49kB)
+[2025-08-01 08:22:26] Fetching org.eclipse.m2e.launching_2.1.100.20250418-1315.jar from https://mirrors.aliyun.com/eclipse//releases/2025-06/202506111000/plugins/ (111.34kB)
+[2025-08-01 08:22:26] Fetching org.eclipse.ant.core_3.7.600.v20241215-2025.jar from https://mirrors.aliyun.com/eclipse//releases/2025-06/202506111000/plugins/ (109.84kB)
+[2025-08-01 08:22:26] Fetching org.eclipse.equinox.p2.director_2.6.700.v20250513-1040.jar from https://mirrors.aliyun.com/eclipse//releases/2025-06/202506111000/plugins/ (114.92kB)
+[2025-08-01 08:22:26] Fetching org.eclipse.nebula.widgets.cdatetime_1.5.0.202402091246.jar from https://mirrors.aliyun.com/eclipse//releases/2025-06/202506111000/plugins/ (111.85kB)
+[2025-08-01 08:22:26] Fetching org.eclipse.mylyn.wikitext.confluence_4.7.0.v20250326-1000.jar from https://mirrors.aliyun.com/eclipse//releases/2025-06/202506111000/plugins/ (91.64kB)
+[2025-08-01 08:22:26] Fetching org.eclipse.equinox.security_1.4.600.v20250521-0413.jar from https://mirrors.aliyun.com/eclipse//releases/2025-06/202506111000/plugins/ (117.79kB)
+[2025-08-01 08:22:26] Fetching org.eclipse.ui.views.properties.tabbed_3.10.400.v20240915-2200.jar from https://download.eclipse.org/releases/2025-06/202506111000/plugins/ (112.25kB)
+[2025-08-01 08:22:26] Fetching org.eclipse.oomph.workingsets.editor_1.17.0.v20250218-0822.jar from https://mirrors.aliyun.com/eclipse//releases/2025-06/202506111000/plugins/ (118.3kB)
+[2025-08-01 08:22:26] Fetching org.eclipse.core.commands_3.12.400.v20250312-0643.jar from https://mirrors.aliyun.com/eclipse//releases/2025-06/202506111000/plugins/ (119.25kB)
+[2025-08-01 08:22:26] Fetching org.eclipse.ecf.provider.jmdns_4.4.0.v20231021-2050.jar from https://mirrors.aliyun.com/eclipse//releases/2025-06/202506111000/plugins/ (118.96kB)
+[2025-08-01 08:22:27] Fetching org.eclipse.eclemma.core_3.1.10.202505212130.jar from https://mirror.kakao.com/eclipse/releases/2025-06/202506111000/plugins/
+[2025-08-01 08:22:27] Fetching org.eclipse.core.filebuffers_3.8.400.v20250108-1526.jar from https://mirrors.aliyun.com/eclipse//releases/2025-06/202506111000/plugins/ (119.44kB)
+[2025-08-01 08:22:27] Fetching org.eclipse.jsch.ui_1.5.700.v20250504-2222.jar from https://mirror.kakao.com/eclipse/releases/2025-06/202506111000/plugins/
+[2025-08-01 08:22:27] Fetching org.objectweb.asm_9.8.0.jar from https://mirrors.aliyun.com/eclipse//releases/2025-06/202506111000/plugins/ (123.16kB)
+[2025-08-01 08:22:27] Fetching org.hamcrest_3.0.0.jar from https://mirrors.aliyun.com/eclipse//releases/2025-06/202506111000/plugins/ (123.41kB)
+[2025-08-01 08:22:27] Fetching org.eclipse.core.jobs_3.15.600.v20250513-1234.jar from https://download.eclipse.org/releases/2025-06/202506111000/plugins/ (117.59kB)
+[2025-08-01 08:22:27] Fetching org.eclipse.equinox.p2.ui.sdk.scheduler_1.6.500.v20250520-0551.jar from https://mirrors.aliyun.com/eclipse//releases/2025-06/202506111000/plugins/ (125.28kB)
+[2025-08-01 08:22:27] Fetching org.eclipse.ui.views.properties.tabbed_3.10.400.v20240915-2200.jar from https://download.eclipse.org/releases/2025-06/202506111000/plugins/
+[2025-08-01 08:22:27] Fetching org.eclipse.ui.views_3.12.600.v20250426-1716.jar from https://mirrors.aliyun.com/eclipse//releases/2025-06/202506111000/plugins/ (123.71kB)
+[2025-08-01 08:22:27] Fetching org.eclipse.equinox.preferences_3.11.400.v20250520-0549.jar from https://mirrors.aliyun.com/eclipse//releases/2025-06/202506111000/plugins/ (126.78kB)
+[2025-08-01 08:22:27] Fetching org.jacoco.report_0.8.13.202504020838.jar from https://mirrors.aliyun.com/eclipse//releases/2025-06/202506111000/plugins/ (128.03kB)
+[2025-08-01 08:22:28] Fetching org.eclipse.mylyn.commons.core_4.7.0.v20250326-1000.jar from https://mirrors.aliyun.com/eclipse//releases/2025-06/202506111000/plugins/ (127.54kB)
+[2025-08-01 08:22:28] Fetching org.eclipse.wildwebdeveloper.xml_1.3.6.202409052135.jar from https://mirrors.aliyun.com/eclipse//releases/2025-06/202506111000/plugins/ (8.16MB)
+[2025-08-01 08:22:28] Fetching org.eclipse.oomph.setup.edit_1.19.0.v20250422-1311.jar from https://mirrors.aliyun.com/eclipse//releases/2025-06/202506111000/plugins/ (188.86kB)
+[2025-08-01 08:22:28] Fetching org.eclipse.wst.common.frameworks_1.3.0.v202308161955.jar from https://download.eclipse.org/releases/2025-06/202506111000/plugins/ (127.81kB)
+[2025-08-01 08:22:28] Fetching org.eclipse.jdt.junit.core_3.13.500.v20250108-1123.jar from https://mirrors.aliyun.com/eclipse//releases/2025-06/202506111000/plugins/ (185.78kB)
+[2025-08-01 08:22:28] Fetching org.eclipse.core.jobs_3.15.600.v20250513-1234.jar from https://download.eclipse.org/releases/2025-06/202506111000/plugins/
+[2025-08-01 08:22:28] Fetching org.eclipse.jdt.core.manipulation_1.23.0.v20250521-2253.jar from https://mirrors.aliyun.com/eclipse//releases/2025-06/202506111000/plugins/ (4.34MB)
+[2025-08-01 08:22:29] Fetching org.eclipse.equinox.p2.artifact.repository_1.5.700.v20250515-0511.jar from https://mirrors.aliyun.com/eclipse//releases/2025-06/202506111000/plugins/ (182.11kB)
+[2025-08-01 08:22:29] Fetching org.eclipse.wildwebdeveloper.xml_1.3.6.202409052135.jar from https://mirrors.aliyun.com/eclipse//releases/2025-06/202506111000/plugins/
+[2025-08-01 08:22:29] Fetching org.eclipse.wst.common.frameworks_1.3.0.v202308161955.jar from https://download.eclipse.org/releases/2025-06/202506111000/plugins/
+[2025-08-01 08:22:29] Fetching org.eclipse.m2e.archetype.common_3.2.104.jar from https://mirrors.aliyun.com/eclipse//releases/2025-06/202506111000/plugins/ (179.58kB)
+[2025-08-01 08:22:29] Fetching org.eclipse.jdt.core.manipulation_1.23.0.v20250521-2253.jar from https://mirrors.aliyun.com/eclipse//releases/2025-06/202506111000/plugins/
+[2025-08-01 08:22:29] Fetching org.eclipse.jetty.session_12.0.21.jar from https://download.eclipse.org/releases/2025-06/202506111000/plugins/ (114.57kB)
+[2025-08-01 08:22:30] Fetching org.eclipse.equinox.security.ui_1.4.500.v20250521-0417.jar from https://mirrors.aliyun.com/eclipse//releases/2025-06/202506111000/plugins/ (175.38kB)
+[2025-08-01 08:22:30] Fetching org.eclipse.emf.common.ui_2.25.0.v20250329-0911.jar from https://mirrors.aliyun.com/eclipse//releases/2025-06/202506111000/plugins/ (173.02kB)
+[2025-08-01 08:22:30] Fetching com.googlecode.javaewah.JavaEWAH_1.2.3.jar from https://mirrors.aliyun.com/eclipse//releases/2025-06/202506111000/plugins/ (166.57kB)
+[2025-08-01 08:22:30] Fetching org.eclipse.mylyn.reviews.core_4.7.0.v20250326-1000.jar from https://mirror.library.ucy.ac.cy/eclipse/releases/2025-06/202506111000/plugins/ (169.97kB)
+[2025-08-01 08:22:31] Fetching org.eclipse.mylyn.context.ui_4.7.0.v20250326-1000.jar from https://mirrors.aliyun.com/eclipse//releases/2025-06/202506111000/plugins/ (165.84kB)
+[2025-08-01 08:22:31] Fetching org.eclipse.ui.externaltools_3.6.600.v20250424-1838.jar from https://mirrors.aliyun.com/eclipse//releases/2025-06/202506111000/plugins/ (165kB)
+[2025-08-01 08:22:31] Fetching org.tukaani.xz_1.10.0.jar from https://mirrors.aliyun.com/eclipse//releases/2025-06/202506111000/plugins/ (164.62kB)
+[2025-08-01 08:22:31] Fetching org.eclipse.core.databinding.property_1.10.400.v20250409-0730.jar from https://mirror.library.ucy.ac.cy/eclipse/releases/2025-06/202506111000/plugins/ (167.44kB)
+[2025-08-01 08:22:31] Fetching org.eclipse.mylyn.reviews.core_4.7.0.v20250326-1000.jar from https://mirror.library.ucy.ac.cy/eclipse/releases/2025-06/202506111000/plugins/
+[2025-08-01 08:22:32] Fetching org.eclipse.jetty.session_12.0.21.jar from https://download.eclipse.org/releases/2025-06/202506111000/plugins/
+[2025-08-01 08:22:32] Fetching org.eclipse.ant.launching_1.4.700.v20250120-0913.jar from https://mirrors.aliyun.com/eclipse//releases/2025-06/202506111000/plugins/ (164.14kB)
+[2025-08-01 08:22:32] Fetching org.eclipse.jdt.bcoview_1.3.0.v20250114-1355.jar from https://mirrors.aliyun.com/eclipse//releases/2025-06/202506111000/plugins/ (163.63kB)
+[2025-08-01 08:22:32] Fetching org.eclipse.core.databinding.property_1.10.400.v20250409-0730.jar from https://mirror.library.ucy.ac.cy/eclipse/releases/2025-06/202506111000/plugins/
+[2025-08-01 08:22:32] Fetching org.eclipse.m2e.jdt_2.4.100.20250418-1315.jar from https://mirrors.aliyun.com/eclipse//releases/2025-06/202506111000/plugins/ (162.94kB)
+[2025-08-01 08:22:33] Fetching org.eclipse.mylyn.java.ui_4.7.0.v20250326-1000.jar from https://mirror.library.ucy.ac.cy/eclipse/releases/2025-06/202506111000/plugins/ (163.54kB)
+[2025-08-01 08:22:33] Fetching org.eclipse.equinox.common_3.20.100.v20250506-0427.jar from https://mirrors.aliyun.com/eclipse//releases/2025-06/202506111000/plugins/ (160.92kB)
+[2025-08-01 08:22:33] Fetching org.eclipse.mylyn.commons.workbench_4.7.0.v20250326-1000.jar from https://mirrors.aliyun.com/eclipse//releases/2025-06/202506111000/plugins/ (161.68kB)
+[2025-08-01 08:22:34] Fetching org.eclipse.nebula.cwt_1.1.0.202402091246.jar from https://mirrors.aliyun.com/eclipse//releases/2025-06/202506111000/plugins/ (159.12kB)
+[2025-08-01 08:22:34] Fetching org.eclipse.m2e.archetype.maven-artifact-transfer_0.13.1.2.jar from https://mirrors.aliyun.com/eclipse//releases/2025-06/202506111000/plugins/ (156.3kB)
+[2025-08-01 08:22:34] Fetching org.eclipse.tm4e.languageconfiguration_0.14.1.202501071849.jar from https://mirrors.aliyun.com/eclipse//releases/2025-06/202506111000/plugins/ (156.7kB)
+[2025-08-01 08:22:34] Fetching org.eclipse.mylyn.java.ui_4.7.0.v20250326-1000.jar from https://mirror.library.ucy.ac.cy/eclipse/releases/2025-06/202506111000/plugins/
+[2025-08-01 08:22:35] Fetching org.eclipse.lsp4j.jsonrpc_0.24.0.v20250131-1745.jar from https://mirrors.aliyun.com/eclipse//releases/2025-06/202506111000/plugins/ (149.77kB)
+[2025-08-01 08:22:35] Fetching org.eclipse.ui.ide.application_1.5.700.v20250514-1719.jar from https://mirrors.aliyun.com/eclipse//releases/2025-06/202506111000/plugins/ (154.7kB)
+[2025-08-01 08:22:35] Fetching org.eclipse.e4.ui.workbench.swt_0.17.800.v20250422-1254.jar from https://mirror.library.ucy.ac.cy/eclipse/releases/2025-06/202506111000/plugins/ (160.26kB)
+[2025-08-01 08:22:35] Fetching org.eclipse.tips.core_0.3.400.v20240413-1529.jar from https://mirrors.aliyun.com/eclipse//releases/2025-06/202506111000/plugins/ (149.59kB)
+[2025-08-01 08:22:36] Fetching org.eclipse.equinox.launcher.win32.win32.x86_64_1.2.1300.v20250331-1702.jar from https://mirrors.aliyun.com/eclipse//releases/2025-06/202506111000/plugins/ (148.44kB)
+[2025-08-01 08:22:36] Fetching org.apache.aries.spifly.dynamic.bundle_1.3.7.jar from https://mirrors.nju.edu.cn/eclipse//releases/2025-06/202506111000/plugins/ (150.35kB)
+[2025-08-01 08:22:36] Fetching org.eclipse.e4.ui.workbench.swt_0.17.800.v20250422-1254.jar from https://mirror.library.ucy.ac.cy/eclipse/releases/2025-06/202506111000/plugins/
+[2025-08-01 08:22:36] Fetching junit-platform-commons_1.12.2.jar from https://mirrors.aliyun.com/eclipse//releases/2025-06/202506111000/plugins/ (148.3kB)
+[2025-08-01 08:22:36] Fetching org.eclipse.equinox.p2.ui.importexport_1.4.700.v20250520-0546.jar from https://mirrors.aliyun.com/eclipse//releases/2025-06/202506111000/plugins/ (145.33kB)
+[2025-08-01 08:22:36] Fetching org.apache.batik.util_1.18.0.v20241009-1200.jar from https://mirrors.aliyun.com/eclipse//releases/2025-06/202506111000/plugins/ (142.42kB)
+[2025-08-01 08:22:36] Fetching org.eclipse.orbit.xml-apis-ext_1.0.0.v20240917-0534.jar from https://mirrors.aliyun.com/eclipse//releases/2025-06/202506111000/plugins/ (142.12kB)
+[2025-08-01 08:22:36] Fetching org.eclipse.jetty.ee8.servlet_12.0.21.jar from https://mirrors.aliyun.com/eclipse//releases/2025-06/202506111000/plugins/ (142.01kB)
+[2025-08-01 08:22:36] Fetching org.eclipse.equinox.p2.metadata.repository_1.5.600.v20250517-0340.jar from https://mirrors.aliyun.com/eclipse//releases/2025-06/202506111000/plugins/ (141.78kB)
+[2025-08-01 08:22:36] Fetching org.eclipse.jetty.security_12.0.21.jar from https://mirrors.aliyun.com/eclipse//releases/2025-06/202506111000/plugins/ (141.55kB)
+[2025-08-01 08:22:36] Fetching org.eclipse.ecf_3.13.0.v20250304-2338.jar from https://mirrors.aliyun.com/eclipse//releases/2025-06/202506111000/plugins/ (139.71kB)
+[2025-08-01 08:22:36] Fetching org.eclipse.equinox.console_1.4.1000.v20250518-0610.jar from https://mirrors.aliyun.com/eclipse//releases/2025-06/202506111000/plugins/ (138.53kB)
+[2025-08-01 08:22:36] Fetching org.eclipse.ecf.provider.filetransfer_3.3.100.v20250115-0406.jar from https://mirrors.aliyun.com/eclipse//releases/2025-06/202506111000/plugins/ (137.75kB)
+[2025-08-01 08:22:36] Fetching org.eclipse.equinox.p2.touchpoint.eclipse_2.4.500.v20250317-0609.jar from https://mirrors.aliyun.com/eclipse//releases/2025-06/202506111000/plugins/ (138.14kB)
+[2025-08-01 08:22:36] Fetching org.eclipse.mylyn.context.core_4.7.0.v20250326-1000.jar from https://mirrors.aliyun.com/eclipse//releases/2025-06/202506111000/plugins/ (133.67kB)
+[2025-08-01 08:22:36] Fetching org.eclipse.oomph.resources_1.21.0.v20241013-1019.jar from https://mirrors.aliyun.com/eclipse//releases/2025-06/202506111000/plugins/ (134.69kB)
+[2025-08-01 08:22:36] Fetching jakarta.xml.bind_2.3.3.v20201118-1818.jar from https://mirrors.aliyun.com/eclipse//releases/2025-06/202506111000/plugins/ (133.35kB)
+[2025-08-01 08:22:36] Fetching org.eclipse.mylyn.jenkins.core_4.7.0.v20250326-1000.jar from https://mirrors.aliyun.com/eclipse//releases/2025-06/202506111000/plugins/ (129.39kB)
+[2025-08-01 08:22:36] Fetching org.apache.xmlrpc.common_3.1.3.v20181004-1955.jar from https://mirrors.aliyun.com/eclipse//releases/2025-06/202506111000/plugins/ (129.32kB)
+[2025-08-01 08:22:36] Fetching org.eclipse.debug.ui.launchview_1.1.800.v20250514-1721.jar from https://mirrors.aliyun.com/eclipse//releases/2025-06/202506111000/plugins/ (129.12kB)
+[2025-08-01 08:22:37] Fetching org.eclipse.e4.ui.workbench.addons.swt_1.5.700.v20250422-1254.jar from https://mirrors.aliyun.com/eclipse//releases/2025-06/202506111000/plugins/ (128.85kB)
+[2025-08-01 08:22:37] Fetching org.eclipse.mylyn.team.ui_4.7.0.v20250326-1000.jar from https://mirrors.nju.edu.cn/eclipse//releases/2025-06/202506111000/plugins/ (134.64kB)
+[2025-08-01 08:22:38] Mirrored 76 artifacts from https://mirrors.aliyun.com/eclipse//releases/2025-06/202506111000/ at 670kb/s
+[2025-08-01 08:22:38] Mirrored 3 artifacts from https://mirrors.nju.edu.cn/eclipse//releases/2025-06/202506111000/ at 78kb/s
+[2025-08-01 08:22:38] Mirrored 1 artifacts from https://mirrors.xmission.com/eclipse/releases/2025-06/202506111000/ at 62kb/s
+[2025-08-01 08:22:38] Mirrored 1 artifacts from https://mirror.umd.edu/eclipse/releases/2025-06/202506111000/ at 51kb/s
+[2025-08-01 08:22:38] Mirrored 3 artifacts from https://mirror.kakao.com/eclipse/releases/2025-06/202506111000/ at 51kb/s
+[2025-08-01 08:22:38] Mirrored 5 artifacts from https://mirror.library.ucy.ac.cy/eclipse/releases/2025-06/202506111000/ at 34kb/s
+[2025-08-01 08:22:38] Mirrored 5 artifacts from https://download.eclipse.org/releases/2025-06/202506111000/ at 25kb/s
+[2025-08-01 08:22:38] Mirrored 1 artifacts from https://ftp.yz.yamagata-u.ac.jp/pub/eclipse/releases/2025-06/202506111000/ at 0kb/s with 1 failures
+[2025-08-01 08:22:38] Mirrored 1 artifacts from https://ftp.jaist.ac.jp/pub/eclipse/releases/2025-06/202506111000/ at 0kb/s with 1 failures
+[2025-08-01 08:22:38] Mirrored 1 artifacts from https://mirror.csclub.uwaterloo.ca/eclipse/releases/2025-06/202506111000/ at 0kb/s with 1 failures
+[2025-08-01 08:22:38] Mirrored 1 artifacts from https://mirror.cs.odu.edu/eclipse/releases/2025-06/202506111000/ at 0kb/s with 1 failures
+[2025-08-01 08:22:38] Collected 96 artifacts for https://download.eclipse.org/releases/2025-06/202506111000 in 15.967s
+[2025-08-01 08:22:38] Collecting 5 artifacts from https://download.eclipse.org/technology/epp/packages/2025-06/202506041200
+[2025-08-01 08:22:39] Fetching org.eclipse.epp.package.common.feature_4.36.0.20250605-1300.jar from https://download.eclipse.org/technology/epp/packages/2025-06/202506041200/features/ (23.19kB)
+[2025-08-01 08:22:39] Fetching org.eclipse.epp.package.java_4.36.0.20250605-1300.jar from https://download.eclipse.org/technology/epp/packages/2025-06/202506041200/plugins/ (268.16kB)
+[2025-08-01 08:22:39] Fetching epp.package.java.executable.win32.win32.x86_64_4.36.0.20250605-1300 from https://download.eclipse.org/technology/epp/packages/2025-06/202506041200/binary/ (280.65kB)
+[2025-08-01 08:22:39] Fetching org.eclipse.epp.package.java.feature_4.36.0.20250605-1300.jar from https://download.eclipse.org/technology/epp/packages/2025-06/202506041200/features/ (22.68kB)
+[2025-08-01 08:22:39] Fetching org.eclipse.epp.package.common_4.36.0.20250605-1300.jar from https://download.eclipse.org/technology/epp/packages/2025-06/202506041200/plugins/ (283.25kB)
+[2025-08-01 08:22:40] Fetching org.eclipse.epp.package.java_4.36.0.20250605-1300.jar from https://download.eclipse.org/technology/epp/packages/2025-06/202506041200/plugins/
+[2025-08-01 08:22:40] Fetching epp.package.java.executable.win32.win32.x86_64_4.36.0.20250605-1300 from https://download.eclipse.org/technology/epp/packages/2025-06/202506041200/binary/
+[2025-08-01 08:22:40] Fetching org.eclipse.epp.package.common_4.36.0.20250605-1300.jar from https://download.eclipse.org/technology/epp/packages/2025-06/202506041200/plugins/
+[2025-08-01 08:22:42] Mirrored 5 artifacts from https://download.eclipse.org/technology/epp/packages/2025-06/202506041200/ at 65kb/s
+[2025-08-01 08:22:42] Collected 5 artifacts for https://download.eclipse.org/technology/epp/packages/2025-06/202506041200 in 4.043s
+[2025-08-01 08:22:42] Collecting 6 artifacts from https://download.eclipse.org/oomph/updates/milestone/latest
+[2025-08-01 08:22:43] Fetching S20250730-083846-1.38.0-M2&countryCode=in&timeZone=5&format=xml from https://www.eclipse.org/downloads/download.php?file=/oomph/drops/milestone/ (63B)
+[2025-08-01 08:22:44] Fetching org.eclipse.oomph.setup.core_1.34.0.v20250612-1417.jar from https://download.eclipse.org/oomph/drops/milestone/S20250730-083846-1.38.0-M2/features/ (22.42kB)
+[2025-08-01 08:22:44] Fetching org.eclipse.oomph.p2_1.34.0.v20250613-0619.jar from https://download.eclipse.org/oomph/drops/milestone/S20250730-083846-1.38.0-M2/features/ (22.3kB)
+[2025-08-01 08:22:44] Fetching org.eclipse.oomph.util_1.26.0.v20250612-0523.jar from https://download.eclipse.org/oomph/drops/milestone/S20250730-083846-1.38.0-M2/plugins/ (243.84kB)
+[2025-08-01 08:22:44] Fetching org.eclipse.oomph.setup_1.37.0.v20250613-0619.jar from https://download.eclipse.org/oomph/drops/milestone/S20250730-083846-1.38.0-M2/features/ (22.34kB)
+[2025-08-01 08:22:44] Fetching org.eclipse.oomph.p2.ui_1.24.0.v20250613-0619.jar from https://download.eclipse.org/oomph/drops/milestone/S20250730-083846-1.38.0-M2/plugins/ (386.07kB)
+[2025-08-01 08:22:44] Fetching org.eclipse.oomph.setup_1.32.0.v20250612-1417.jar from https://download.eclipse.org/oomph/drops/milestone/S20250730-083846-1.38.0-M2/plugins/ (368.64kB)
+[2025-08-01 08:22:45] Fetching org.eclipse.oomph.util_1.26.0.v20250612-0523.jar from https://download.eclipse.org/oomph/drops/milestone/S20250730-083846-1.38.0-M2/plugins/
+[2025-08-01 08:22:46] Fetching org.eclipse.oomph.p2.ui_1.24.0.v20250613-0619.jar from https://download.eclipse.org/oomph/drops/milestone/S20250730-083846-1.38.0-M2/plugins/
+[2025-08-01 08:22:46] Fetching org.eclipse.oomph.setup_1.32.0.v20250612-1417.jar from https://download.eclipse.org/oomph/drops/milestone/S20250730-083846-1.38.0-M2/plugins/
+[2025-08-01 08:22:48] Mirrored 6 artifacts from https://download.eclipse.org/oomph/drops/milestone/S20250730-083846-1.38.0-M2/ at 62kb/s
+[2025-08-01 08:22:48] Collected 6 artifacts for https://download.eclipse.org/oomph/updates/milestone/latest in 5.843s
+[2025-08-01 08:22:48] Collecting 3 artifacts from https://download.eclipse.org/justj/jres/21/updates/release/latest
+[2025-08-01 08:22:49] Fetching 21.0.8&countryCode=in&timeZone=5&format=xml from https://www.eclipse.org/downloads/download.php?file=/justj/jres/21/updates/release/
+[2025-08-01 08:22:49] Fetching org.eclipse.justj.openjdk.hotspot.jre.full_21.0.8.v20250724-1412.jar from https://mirror.library.ucy.ac.cy/eclipse/justj/jres/21/updates/release/21.0.8/features/ (24.74kB)
+[2025-08-01 08:22:49] Fetching org.eclipse.justj.openjdk.hotspot.jre.full_21.0.8.v20250724-1412.jar from https://mirror.kakao.com/eclipse/justj/jres/21/updates/release/21.0.8/plugins/ (21.35kB)
+[2025-08-01 08:22:53] Fetching org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_21.0.8.v20250724-1412.jar from https://mirrors.nju.edu.cn/eclipse//justj/jres/21/updates/release/21.0.8/plugins/ (126.99MB)
+[2025-08-01 08:22:54] Fetching org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_21.0.8.v20250724-1412.jar from https://mirrors.nju.edu.cn/eclipse//justj/jres/21/updates/release/21.0.8/plugins/
+[2025-08-01 08:24:56] An error was detected while performing the engine operation and the changes are being rolled back. See the log for details.
+[2025-08-01 08:24:56] java.lang.IllegalStateException: Attempt to access stopped agent: org.eclipse.equinox.internal.p2.core.ProvisioningAgent@2eea40dc
+  at org.eclipse.equinox.internal.p2.core.ProvisioningAgent.checkRunning(ProvisioningAgent.java:91)
+  at org.eclipse.equinox.internal.p2.core.ProvisioningAgent.getService(ProvisioningAgent.java:51)
+  at org.eclipse.equinox.internal.p2.engine.SimpleProfileRegistry.ignoreExistingProfile(SimpleProfileRegistry.java:336)
+  at org.eclipse.equinox.internal.p2.engine.SimpleProfileRegistry.internalGetProfile(SimpleProfileRegistry.java:287)
+  at org.eclipse.equinox.internal.p2.engine.SimpleProfileRegistry.getProfile(SimpleProfileRegistry.java:204)
+  at org.eclipse.oomph.p2.internal.core.AgentImpl.getCurrentProfile(AgentImpl.java:411)
+  at org.eclipse.oomph.setup.p2.impl.P2TaskImpl.perform(P2TaskImpl.java:953)
+  at org.eclipse.oomph.setup.internal.core.SetupTaskPerformer.doPerformNeededSetupTasks(SetupTaskPerformer.java:3876)
+  at org.eclipse.oomph.setup.internal.core.SetupTaskPerformer.performNeededSetupTasks(SetupTaskPerformer.java:3804)
+  at org.eclipse.oomph.setup.internal.core.SetupTaskPerformer.performTriggeredSetupTasks(SetupTaskPerformer.java:3785)
+  at org.eclipse.oomph.setup.internal.core.SetupTaskPerformer.perform(SetupTaskPerformer.java:3663)
+  at org.eclipse.oomph.setup.internal.installer.SimpleVariablePage.installPerform(SimpleVariablePage.java:1360)
+  at org.eclipse.oomph.setup.internal.installer.SimpleVariablePage$20.run(SimpleVariablePage.java:1167)
+
+[2025-08-01 08:24:56] 
